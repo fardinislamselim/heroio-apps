@@ -2,13 +2,6 @@ Below is a clean, professional, and complete **README Overview** for your **HERO
 
 ---
 
-# 🚀 HERO.IO – App Download Platform
-
-![HERO.IO Screenshot](https://raw.githubusercontent.com/yourusername/hero.io/main/screenshot/homepage.png)
-*(Upload a screenshot to GitHub and replace this link.)*
-
----
-
 ## 📌 Project Overview (Short & Clear)
 
 **HERO.IO** is a modern and responsive application download platform built with **React**, **JavaScript**, and **TailwindCSS**.
